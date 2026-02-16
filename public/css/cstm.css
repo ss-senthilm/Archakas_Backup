@@ -1,0 +1,40 @@
+#main-background {
+    background: #ff9933;
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ff9933), color-stop(100%,#fff1e4));
+    background: -webkit-linear-gradient(top,  #ff9933 0%, #fff1e4 100%);
+    background:    -moz-linear-gradient(top,  #ff9933 0%, #fff1e4 100%);
+    background:     -ms-linear-gradient(top,  #ff9933 0%, #fff1e4 100%);
+    background:      -o-linear-gradient(top,  #ff9933 0%, #fff1e4 100%);
+    background:         linear-gradient(to bottom, #ff9933 0%, #fff1e4 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ff9933', endColorstr='#fff1e4',GradientType=0 );
+    background-attachment: fixed;
+}
+
+.nav-link.active {
+    text-decoration: underline overline;
+    text-underline-offset: 0.5em;
+}
+
+.menu a {
+    position: relative;
+    text-decoration: none;
+    /* font-size: 1.5rem; */
+    color: #000;
+}
+  
+.menu a::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 3px;
+    top: 100%;
+    left: 0;
+    background: #ff7000;
+    transition: transform 0.5s;
+    transform: scaleX(0);
+    transform-origin: left;
+}
+  
+.menu a:hover::after {
+    transform: scaleX(1);
+}
